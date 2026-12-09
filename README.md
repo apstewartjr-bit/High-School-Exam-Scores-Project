@@ -24,7 +24,7 @@ The data has no ID column, so each student is identified by the 0-based row numb
 
 Most exam scores lie between 60 and 75, with a thin tail of high scores up to 101. The red line marks my cut-off of 70.
 
-Distribution of the exam score
+**Distribution of the exam score**
 
 Among the numeric attributes, Attendance and Hours_Studied separate the two classes best: the median attendance is 92% for "high" students against 76% for the others, and the median study time is 24 hours against 19. Previous_Scores and Tutoring_Sessions show smaller shifts, and Sleep_Hours and Physical_Activity do not differ. (All comparison histograms are normalized and use the same bin edges for both classes.)
 
