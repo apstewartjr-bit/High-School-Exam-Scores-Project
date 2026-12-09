@@ -68,6 +68,9 @@ Unexplained high scores. 48 students have scores of 80 or more (up to 101); the 
 Linear regression of the exam score on the attributes (out-of-fold): most students lie on the diagonal, the scores of 80 or more do not
 
 **Performance Comparison**
+
+![image alt](https://github.com/apstewartjr-bit/High-School-Exam-Scores-Project/blob/6a3d13d8219a5107d7755ab3b9edd1dc79087f05/test_confusion_and_roc.png)
+
 Key metrics: ROC AUC (headline), accuracy, F1 for the "high" class, and the recall of each class. There is no competition metric because there is no competition.
 Development rows are means over the 15 cross-validation splits (the spread over splits is about 0.006 in AUC and 0.005 in accuracy); the last row is the one-time score on the untouched test sample.
 
