@@ -26,7 +26,7 @@ Most exam scores lie between 60 and 75, with a thin tail of high scores up to 10
 
 **Distribution of the exam score**
 
-
+![image alt](https://github.com/apstewartjr-bit/High-School-Exam-Scores-Project/blob/8007552f2b0918909bd29efabd7a8810f8da9076/exam_score_distribution.png)
 
 Among the numeric attributes, Attendance and Hours_Studied separate the two classes best: the median attendance is 92% for "high" students against 76% for the others, and the median study time is 24 hours against 19. Previous_Scores and Tutoring_Sessions show smaller shifts, and Sleep_Hours and Physical_Activity do not differ. (All comparison histograms are normalized and use the same bin edges for both classes.)
 
