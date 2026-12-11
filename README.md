@@ -65,6 +65,10 @@ Imbalanced classes (75/25): always answering "not high" is 75% accurate, so I us
 A suspiciously good result. Logistic regression (AUC 0.985) beat the random forest (0.965) and boosted trees (0.973 to 0.974), which is unusual. A linear regression of Exam_Score on the attributes shows why: for the 99.3% of students with a score below 80 it predicts the score to within 1 point (R-squared 0.98, typical error 0.42 points), so the score is essentially a weighted sum of the attributes plus rounding. Real exam scores would not be this predictable, so the data looks artificially generated.
 Unexplained high scores. 48 students have scores of 80 or more (up to 101); the linear model underpredicts them by 23 points on average, so the attributes do not explain them.
 
+**Why 70 was chosen as the cutoff for "high" scores**
+
+The original target, `Exam_Score`, is continuous, so I created the classification target myself, and the cut-off of 70 is a judgment call, not something the data defines. I chose 70 for three reasons: it is a conventional grade boundary on a 0-100 scale (the "C" line in many grading systems), so "70 or above" is easy to explain; it makes "high" a meaningful minority group, since scores average 67.2 (median 67, standard deviation 3.9), so 70 sits about 0.7 standard deviations above the mean and about 25% of students (1,624 of 6,606) are "high", whereas lower cut-offs make "high" close to average (66 gives 68% of students, 68 gives 45%) and higher cut-offs leave too few "high" students (72 gives 10%, 74 gives 3.5%) that are increasingly made up of a thin tail of unexplained scores of 80 or more; and, because the cut-off is a choice, I tested its effect by repeating the analysis at 66, 68, 72 and 74, where the conclusions hold for cut-offs from 66 to 72 (cross-validated AUC 0.996, 0.993, 0.985 and 0.959 for 66, 68, 70 and 72) and only weaken at 74 (AUC 0.878), as shown in the table under "Difficulties" in the Training section.
+
 Linear regression of the exam score on the attributes (out-of-fold): most students lie on the diagonal, the scores of 80 or more do not
 
 **Performance Comparison**
